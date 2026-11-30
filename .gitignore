@@ -85,6 +85,16 @@ Icon?
 .Spotlight-V100
 .Trashes
 
+.vsidx/
+*.slnx
+.vscode/
+compile_commands.json
+.clangd/
+Thumbs.db
+Desktop.ini
+*.tmp
+*.bak
+*.log
 
 AGENTS.md
 CLAUDE.md
